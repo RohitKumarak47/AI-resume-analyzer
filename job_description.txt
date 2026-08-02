@@ -1,0 +1,3 @@
+We are looking for a Python developer with strong experience in Machine Learning, 
+Deep Learning, and data analysis. Familiarity with TensorFlow, Scikit-learn, and SQL 
+is required. Experience with Git and version control is a plus.

@@ -1,0 +1,6 @@
+resume.pdf
+*.pdf
+__pycache__/
+*.pyc
+.vscode/
+extracted_resume.txt
